@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Nguyễn;Tuấn Anh;;;
+FN:Nguyễn Tuấn Anh
+NICKNAME:Nguyen Tuan Anh
+ORG:Vietnam National Industry - Energy Group;Petrovietnam Power Project Management Board (PVPMB)
+TITLE:Deputy General Director (Phó Tổng Giám đốc)
+TEL;TYPE=CELL:+84967947886
+TEL;TYPE=WORK,VOICE:+842836386555
+TEL;TYPE=FAX:+842836388555
+EMAIL;TYPE=INTERNET,WORK:anhnt@pvpmb.vn
+URL:https://www.pvpmb.vn
+ADR;TYPE=WORK:;;VIC1 09\, Sai Gon Ba Son Complex Center\, No. 2 Ton Duc Thang\, Sai Gon Ward;Ho Chi Minh City;;;Vietnam
+END:VCARD
